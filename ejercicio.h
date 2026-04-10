@@ -52,24 +52,16 @@ public: // Constructor inicializa un objeto ejercicio con sus valores basicos
 class Cardio : public Ejercicio {
     string maquina;
 public:
-    Cardio(int cod, string nom, int inte, int t, string desc, string maq)
-        : Ejercicio(cod, nom, inte, t, desc), maquina(maq) {}
+    Cardio(int cod, string nom, int inte, int t, string desc, string maq);
     // sobreescribe el metodo del padre para incluir info especifica de cardio
-    void mostrarinfo() override {
-        Ejercicio::mostrarinfo();
-        cout << "Tipo: Cardio | Maquina: " << maquina << endl;
-    }
+    void mostrarinfo() override;
 };
 
 // Herencia de Ejercicios de Fuerza hereda caracteristicas de ejercicios de fuerza
 class Fuerza : public Ejercicio {
     int series;
 public: // constructor de fuerza llama al constructor del padre y añade las series
-    Fuerza(int cod, string nom, int inte, int t, string desc, int s)
-        : Ejercicio(cod, nom, inte, t, desc), series(s) {}
+    Fuerza(int cod, string nom, int inte, int t, string desc, int s);
     // sobreescribe el metodo del padre para incluir info especifica de fuerza
-    void mostrarinfo() override {
-        Ejercicio::mostrarinfo();
-        cout << "Tipo: Fuerza | Series: " << series << endl;
-    }
+    void mostrarinfo() override; 
 };

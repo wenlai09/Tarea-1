@@ -2,22 +2,6 @@
 
 using namespace std;
 
-Ejercicio::Ejercicio(int cod, string nom, int inte, int t, string desc) {
-    codigo = cod;
-    nombre = nom;
-    intensidad = inte;
-    tiempo = t;
-    descripcion = desc;
-    ultimaSemanaUsado = -1;
-}
-
-void Ejercicio::mostrarinfo() {
-    cout << "------------------------------------------" << endl;
-    cout << "ID: " << codigo << " | " << nombre << endl;
-    cout << "Intensidad Nivel: " << intensidad << " | Tiempo: " << tiempo << " min." << endl;
-    cout << "Descripcion: " << descripcion << endl;
-}
-
 Cardio::Cardio(int cod, string nom, int inte, int t, string desc, string maq)
     : Ejercicio(cod, nom, inte, t, desc) {
     maquina = maq;
